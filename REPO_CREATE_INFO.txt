@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-giant-byoungpool-sensitive-recovery-study
+Description (319/350 chars): RIMAN Skincare & RIMAN R&D Ontology Giant BYoungPool™ (Chile): Clinical & Microclimate Evaluation of Giant BYoungPool™ for Post-Procedure Fragile Barrier Stabilization in Ch... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-giant-byoungpool-sensitive-recovery-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-giant-byoungpool-sensitive-recovery-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-giant-byoungpool-sensitive-recovery-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-giant-byoungpool-sensitive-recovery-study/
