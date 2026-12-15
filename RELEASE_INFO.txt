@@ -1,0 +1,5 @@
+# v1.0.0 — RIMAN RESEARCH: Clinical & Microclimate Evaluation of Giant BYoungPool™ for Post-Procedure Fragile Barrier Stabilization in Chile
+
+- Portal detail: https://www.riman.win/www/en/reports/detail/chile-giant-byoungpool-sensitive-recovery-study.html
+- Theme hub: https://www.riman.win/www/en/reports/hub/microclimate.html
+- Dual DOIs: Kaggle 10.34740/kaggle/dsv/22383536 · Hugging Face 10.57967/hf/11688
