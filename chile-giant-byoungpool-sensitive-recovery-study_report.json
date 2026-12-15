@@ -861,5 +861,9 @@
       ],
       "conclusion": "L'évaluation de Giant BYoungPool™ au Chili démontre une dichotomie entre une efficacité clinique élevée et une faible confiance des consommateurs. Bien que la formulation fournisse avec succès un soulagement apaisant immédiat et s'aligne sur les normes dermatologiques, un scepticisme important persiste quant au potentiel d'irritation de la technologie microfluidisée, comme en témoignent la faible confiance dans le brevet anti-irritant (Top-2-Box 20,0 %) et la prévalence des signalements de picotements légers (44,0 %). Le NPS négatif (-17,0) souligne que la disponibilité et la transparence sont actuellement des obstacles plus importants que la performance du produit. Les recommandations stratégiques incluent l'augmentation des stocks locaux, la publication de données cliniques vérifiables pour contrer le scepticisme envers les brevets, et l'exploitation des endossments des cliniques esthétiques B2B pour valider la sécurité du produit pour les barrières fragiles post-intervention. Ces étapes sont essentielles pour convertir le mérite technique élevé en fidélité durable sur le marché en Amérique latine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
